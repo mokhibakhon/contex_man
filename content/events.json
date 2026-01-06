@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "regional-ai-policy-forum",
+    "title": "Regional AI Policy Forum",
+    "date": "2024-10-12",
+    "city": "Tashkent",
+    "type": "Forum",
+    "summary": "Cross-border dialogue on AI regulation, safety, and public sector adoption.",
+    "agenda": [
+      "Opening remarks from national AI leaders",
+      "Policy roundtable: standards and ethics",
+      "Working groups on regional research collaboration"
+    ]
+  },
+  {
+    "slug": "startup-residency-demo-day",
+    "title": "Startup Residency Demo Day",
+    "date": "2024-11-02",
+    "city": "Almaty",
+    "type": "Residency",
+    "summary": "Resident startups share progress with investors, mentors, and partners.",
+    "agenda": [
+      "Demo pitches from cohort startups",
+      "Mentor feedback sessions",
+      "Networking reception"
+    ]
+  },
+  {
+    "slug": "ai-talent-bootcamp",
+    "title": "AI Talent Bootcamp",
+    "date": "2024-09-05",
+    "city": "Bishkek",
+    "type": "Workshop",
+    "summary": "A two-day applied AI training for emerging engineers and researchers.",
+    "agenda": [
+      "Hands-on labs for ML deployment",
+      "Career pathways in regional labs",
+      "Capstone showcase"
+    ]
+  },
+  {
+    "slug": "aica-awards-ceremony",
+    "title": "AICA Awards Ceremony",
+    "date": "2024-12-08",
+    "city": "Samarkand",
+    "type": "Awards",
+    "summary": "Celebrating breakthrough AI research and impact projects across Central Asia.",
+    "agenda": [
+      "Keynote on regional AI impact",
+      "Awards presentation",
+      "Gala reception"
+    ]
+  }
+]

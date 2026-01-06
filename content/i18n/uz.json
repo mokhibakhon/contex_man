@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "programs": "Dasturlar",
+    "awards": "Mukofotlar",
+    "residency": "Rezidentura",
+    "events": "Tadbirlar",
+    "insights": "Tahlillar",
+    "contact": "Aloqa"
+  },
+  "cta": {
+    "applyResident": "Rezident bo‘lish uchun ariza",
+    "explorePrograms": "Dasturlarni ko‘rish",
+    "viewAllEvents": "Barcha tadbirlar",
+    "viewAllInsights": "Barcha materiallar",
+    "viewAwardsDetails": "Mukofotlar tafsilotlari",
+    "submitProject": "Loyihani yuborish",
+    "contact": "Bog‘lanish"
+  },
+  "hero": {
+    "headline": "Markaziy Osiyoda sun’iy intellektni rivojlantiramiz",
+    "subheadline": "AICA — mas’uliyatli AI tadqiqotlari, iste’dodlarni tayyorlash va hamkorlik uchun mintaqaning ishonchli instituti."
+  },
+  "sections": {
+    "whatWeDo": "Nimalar qilamiz",
+    "whatWeDoTitle": "Mintaqaviy AI ekotizimini quramiz",
+    "featuredAwards": "Asosiy dastur",
+    "featuredAwardsTitle": "AICA mukofotlari 2024",
+    "upcomingEvents": "Yaqin tadbirlar",
+    "latestInsights": "So‘nggi tahlillar",
+    "trustedBy": "Hamkorlar"
+  },
+  "newsletter": {
+    "title": "Ekotizimga yaqin bo‘ling",
+    "subtitle": "Dasturlar, tanlovlar va tahlillar bo‘yicha oylik yangiliklar.",
+    "button": "Yangiliklarga yozilish"
+  }
+}

@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface text-ink antialiased;
+}
+
+::selection {
+  background: rgba(58, 166, 255, 0.25);
+}
+
+.container-base {
+  @apply mx-auto w-full max-w-[1200px] px-6 lg:px-8;
+}
+
+.section-title {
+  @apply text-3xl font-semibold text-ink md:text-4xl;
+}
+
+.section-kicker {
+  @apply text-sm font-semibold uppercase tracking-[0.2em] text-accent;
+}
+
+.card {
+  @apply rounded-xl border border-border bg-white p-6 shadow-soft transition hover:-translate-y-0.5 hover:shadow-glow;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2;
+}
+
+.btn-primary {
+  @apply bg-accent text-white hover:bg-[#2493f0];
+}
+
+.btn-secondary {
+  @apply border border-accent text-accent hover:bg-accent hover:text-white;
+}
+
+.btn-ghost {
+  @apply text-ink hover:bg-surface;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full border border-border bg-white px-3 py-1 text-xs font-medium text-ink;
+}
+
+.skip-link {
+  @apply absolute left-4 top-4 z-50 -translate-y-20 rounded-full bg-white px-4 py-2 text-sm font-semibold text-ink shadow-soft transition focus:translate-y-0;
+}
+
+input, textarea, select {
+  @apply w-full rounded-lg border border-border bg-white px-4 py-3 text-sm text-ink shadow-sm focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20;
+}
+
+label {
+  @apply text-sm font-medium text-ink;
+}
+
+[data-dark] {
+  color: white;
+}
+
+[data-dark] .card {
+  @apply border-white/10 bg-white/5 text-white;
+}
