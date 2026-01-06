@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "programs": "Programs",
+    "awards": "Awards",
+    "residency": "Residency",
+    "events": "Events",
+    "insights": "Insights",
+    "contact": "Contact"
+  },
+  "cta": {
+    "applyResident": "Apply as Resident",
+    "explorePrograms": "Explore Programs",
+    "viewAllEvents": "View all events",
+    "viewAllInsights": "View all insights",
+    "viewAwardsDetails": "View awards details",
+    "submitProject": "Submit Project",
+    "contact": "Get in touch"
+  },
+  "hero": {
+    "headline": "Advancing Artificial Intelligence Across Central Asia",
+    "subheadline": "AICA is the region's trusted institute for responsible AI research, talent development, and cross-border collaboration."
+  },
+  "sections": {
+    "whatWeDo": "What we do",
+    "whatWeDoTitle": "Building the regional AI ecosystem",
+    "featuredAwards": "Featured program",
+    "featuredAwardsTitle": "AICA Awards 2024",
+    "upcomingEvents": "Upcoming events",
+    "latestInsights": "Latest insights",
+    "trustedBy": "Trusted by"
+  },
+  "newsletter": {
+    "title": "Stay close to the ecosystem",
+    "subtitle": "Monthly updates on programs, calls, and insight reports.",
+    "button": "Join newsletter"
+  }
+}

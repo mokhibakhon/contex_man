@@ -1,0 +1,37 @@
+[
+  {
+    "id": "policy-lab",
+    "title": "AI Policy Lab",
+    "tag": "research",
+    "description": "Co-design governance frameworks, safety benchmarks, and regional standards with public sector partners.",
+    "cta": "Partner with the lab"
+  },
+  {
+    "id": "awards",
+    "title": "AICA Awards",
+    "tag": "awards",
+    "description": "Annual recognition for breakthrough research, applied AI, and social impact initiatives.",
+    "cta": "See categories"
+  },
+  {
+    "id": "residency",
+    "title": "Startup Residency",
+    "tag": "residency",
+    "description": "A 12-week residency offering mentorship, compute access, and investor connections.",
+    "cta": "Apply to residency"
+  },
+  {
+    "id": "education",
+    "title": "AI Talent Academy",
+    "tag": "education",
+    "description": "Modular training programs for engineers, data scientists, and policy professionals.",
+    "cta": "View curriculum"
+  },
+  {
+    "id": "events",
+    "title": "Ecosystem Events",
+    "tag": "events",
+    "description": "Summits, workshops, and convenings that unite academia, industry, and government.",
+    "cta": "Browse events"
+  }
+]
